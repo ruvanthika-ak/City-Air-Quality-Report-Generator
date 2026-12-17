@@ -134,3 +134,9 @@ The improved prompt was tested successfully.
 ## Author
 
 Developed as an academic project.
+
+## Live Demo
+
+Try the deployed application here:
+
+https://city-air-quality-report-generator-bnexyfyv5aardq8mrhjwye.streamlit.app/
